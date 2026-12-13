@@ -1,0 +1,17 @@
+# ===== 本地私有清单，禁止上传 GitHub =====
+# 收录已失效、暂时不可用、需要外网访问的资源
+LOCAL_UNAVAILABLE.md
+# 11 个分类明细、核验状态与导出脚本都在本地维护；GitHub 上只保留 README.md
+LOCAL_ONLY/
+docs/
+
+# ===== 常见忽略 =====
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+.venv/
+__pycache__/
+node_modules/
+.idea/
+.vscode/
