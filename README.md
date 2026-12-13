@@ -1608,4 +1608,4 @@ Examples of combining several categories into one answer. Tables are in Chinese.
 
 ## Contributing / 贡献
 
-发现链接失效或更好的替代源，欢迎提 Issue / PR，附上页面标题与截图即可。
+发现链接失效或更好的替代源，欢迎提 Issue / PR。

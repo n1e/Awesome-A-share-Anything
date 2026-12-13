@@ -1608,4 +1608,4 @@ Mirrors the Chinese README entry by entry. Each row: name (small text = category
 
 ## Contributing
 
-Broken links or better replacements: open an Issue / PR with the page title and a screenshot.
+Broken links or better replacements: open an Issue / PR.
